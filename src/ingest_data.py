@@ -16,6 +16,7 @@ DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 def sql_data():
     csv_path = DATA_DIR / "raw" / "application_train.csv"
     db_path = DATA_DIR / "credit_database.db"
+    db_path.parent.mkdir(parents=True, exist_ok=True)
 
     if not csv_path.exists():
         logger.error(f"No se encontró el archivo {csv_path}")
