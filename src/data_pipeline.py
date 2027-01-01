@@ -25,7 +25,6 @@ RAW_FEATURES = [
     "ext_source_1",
     "ext_source_2",
     "ext_source_3",
-    "days_birth",
     "days_employed",
     "amt_income_total",
     "amt_credit",
