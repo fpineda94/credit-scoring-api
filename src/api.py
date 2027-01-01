@@ -34,8 +34,9 @@ async def lifespan(app: FastAPI):
 
     # Solicitud de ejemplo para comparar columnas con las que espera el modelo
     example = to_frame(CreditApplication(
+        amt_income_total=200000, amt_credit=500000,
         name_income_type="Working", name_education_type="Higher education",
-    ))
+        ))
     produced = explainer.pipeline.named_steps["features"].transform(example)
     missing = set(explainer.preprocessor.feature_names_in_) - set(produced.columns)
     if missing:
