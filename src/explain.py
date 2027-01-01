@@ -3,16 +3,16 @@ from pathlib import Path
 
 import mlflow
 import mlflow.sklearn
-import numpy as np
 import pandas as pd
 import shap
+import os
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 sys.path.append(str(ROOT_DIR))
 
 from src.tracker import MLFLOW_TRACKING_URI
 
-MODEL_URI = "models:/Credit_Scoring_Production_Model@Champion"
+MODEL_URI = os.getenv("MODEL_URI", "models:/Credit_Scoring_Production_Model@Champion")
 THRESHOLD = 1000 / (1000 + 5000)  # supuestos: ganancia y pérdida por cliente
 
 
