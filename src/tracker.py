@@ -16,7 +16,7 @@ from sklearn.model_selection import cross_val_predict
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 MLFLOW_TRACKING_URI = f"sqlite:///{ROOT_DIR}/mlflow.db"
-DEFAULT_EXPERIMENT = "home_credit_risk_scoring"
+DEFAULT_EXPERIMENT = "home_credit_risk_scoring_no_age"
 
 logger = logging.getLogger(__name__)
 
